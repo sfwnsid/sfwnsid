@@ -45,6 +45,7 @@ class Safwan:
   <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |

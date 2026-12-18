@@ -29,12 +29,14 @@ class Safwan:
 ```
 
 ## 🛠️ Tech Stack
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,html,pytorch,tensorflow,sklearn,pandas,numpy,git,github,vscode,jupyter&perline=12" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,html,pytorch,tensorflow,sklearn,git,github,vscode&perline=9" />
 </p>
-
+ 
 <p align="center">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
   <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white"/>
@@ -43,7 +45,6 @@ class Safwan:
   <img src="https://img.shields.io/badge/Gemini%20API-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 </p>
-
 ## 🚀 Featured Projects
 
 | Project | What it does | Stack |

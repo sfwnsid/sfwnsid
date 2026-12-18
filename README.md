@@ -9,7 +9,6 @@
 <p align="center">
   <a href="http://www.linkedin.com/in/safwan-siddique"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:sfwnsid13@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://komarev.com/ghpvc/?username=sfwnsid&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 </p>
 
 ---
